@@ -1,0 +1,19 @@
+body { font-family: sans-serif; background: #dfe8e2; }
+.calculator {
+  max-width: 280px;
+  margin: 24px auto;
+  padding: 16px;
+  background: #963230;
+  border-radius: 14px;
+}
+#screen {
+  display: block;
+  padding: 12px;
+  margin-bottom: 12px;
+  background: #e0c3c6;
+  font-size: 32px;
+  text-align: right;
+  overflow-x: auto;
+}
+#keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+button { padding: 14px 0; font-size: 20px; border: 0; border-radius: 8px; }
